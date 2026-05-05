@@ -157,17 +157,6 @@
             GitHub Code
           </a>
         </div>
-
-
-        <!-- Title Images Row-->
-        <div class="flex flex-wrap justify-center gap-2 mt-6">
-          <figure class="rounded-lg overflow-hidden shadow-sm">
-              <img src="./assets/images/#" 
-                  alt="title image" 
-                  loading="lazy" 
-                  class="w-full h-auto object-cover">
-            </figure>
-        </div>
       </header>
       <!-- /HERO -->
 
@@ -187,11 +176,13 @@
           We introduce four different scenarios: 1. The perception of the agent is correct and the uncertainty indicators are not included in the observation space. 2. The perception is perturbed, e.g. vehicles of the agent lane are partially removed, and the uncertainty indicators are not included in the observation space. I.e. the agent is not informed about the case, that its perception is wrong. 3. The agent's perception is perturbed and it is informed about the uncertainty, including uncertainty indicators in the observation space. 4. The agent obtains correct perception while informing it about the uncertainty indicators, i.e. the uncertainty tells the agent, that it is perception is always correct. The 4. case serves as a test case, while the others serve as a train and test case. For learning the policy we use the on-policy PPO algorithm [2]. For each scenario (1-3) we first train the agent for 2 million time steps on its scenario, select the best model based on validation and then test the agent's behavior under different perceptual cases.
           
           <div class="space-y-3">
-            <figure class="rounded-lg overflow-hidden shadow-sm">
-              <img src="./assets/images/Fig1.png" 
-                  alt="method_image0" 
-                  loading="lazy" 
-                  class="w-full h-auto object-cover">
+            <figure class="mx-auto flex justify-center rounded-lg overflow-hidden shadow-sm">
+              <img
+                src="./assets/images/Fig1.png"
+                alt="method_image0"
+                loading="lazy"
+                class="w-full max-w-xl h-auto object-contain"
+              />
             </figure>
           </div>
           <sub>An illustration of the main concept of  our experiments in the CARLA driving simulator [1]. The perception consists of a semantic segmentation mask in birds-eye-view. The uncertainty is introduced, by perturbing the perception via removing vehicles. </sub>
@@ -209,11 +200,13 @@
         
           <br><br>
           <div class="space-y-3">
-            <figure class="rounded-lg overflow-hidden shadow-sm">
-              <img src="./assets/images/Fig3.png" 
-                  alt="method_image0" 
-                  loading="lazy" 
-                  class="w-full h-auto object-cover">
+            <figure class="mx-auto flex justify-center rounded-lg overflow-hidden shadow-sm">
+              <img
+                src="./assets/images/Fig3.png"
+                alt="method_image0"
+                loading="lazy"
+                class="w-full max-w-xl h-auto object-contain"
+              />
             </figure>
           </div>
           <sub>A summary of the perceptual perturbations used in our experiments. </sub>
